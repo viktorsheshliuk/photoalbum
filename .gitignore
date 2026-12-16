@@ -42,3 +42,4 @@ system/storage/upload/*
 
 catalog/view/theme/*/stylesheet/ocfilter/ocf.cache.*
 .clinerules
+CLAUDE.md
