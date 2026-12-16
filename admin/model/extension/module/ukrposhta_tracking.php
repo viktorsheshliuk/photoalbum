@@ -77,7 +77,7 @@ class ModelExtensionModuleUkrposhtaTracking extends Model {
 
         $events = array();
 
-        foreach (array(10100, 20700, 20800, 20900, 21500, 21700, 31100, 41000, 41010, 48000, 31200, 31300, 31400, 21400, 10602, 10603) as $code) {
+        foreach (array(10601, 10100, 20700, 20800, 20900, 21500, 21700, 31100, 41000, 41010, 48000, 31200, 31300, 31400, 21400, 10602, 10603) as $code) {
             $events[$code] = $this->language->get('text_ukr_event_' . $code);
         }
 
